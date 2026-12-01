@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "title": "How can a neural network remember what it read a moment ago?",
+      "topic": "Neural Networks",
+      "description": "hₜ = tanh(W xₜ + U hₜ₋₁) A <strong>Feedforward</strong> network sees one snapshot and forgets it. A <strong>Recurrent Neural Network</strong> adds a loop: its <strong>Hidden State</strong> carries a memory from step to step, so \"I grew up in France, so I speak…\" ends with \"French\". Watch the memory carry one clue through a sentence, then see how the same idea warns engineers before a bearing fails.",
+      "date": "2026-11-30",
+      "url": "https://www.linkedin.com/posts/hamid-ahmadiasl_deeplearning-recurrentneuralnetworks-rnn-activity-7533097747151777792-XUTA",
+      "file": "",
+      "watch": true
+    },
+    {
       "title": "What is Ant Colony Optimization (ACO)?",
       "topic": "Optimization",
       "description": "How do computers take inspiration from it? τ ← (1−ρ)τ + Δτ: every <strong>pheromone</strong> trail slowly fades, and grows stronger each time an ant uses it. Watch tiny ants find the shortest path with no map and no leader, the core idea of <strong>swarm intelligence</strong>.",

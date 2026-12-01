@@ -188,7 +188,7 @@
   add("explore.sub", "Jump into a section — each page has the same menu, theme and assistant.", "وارد هر بخش شوید — همه‌ی صفحه‌ها منو، ظاهر و دستیار یکسانی دارند.", "Entra in una sezione: ogni pagina ha lo stesso menu, lo stesso tema e lo stesso assistente.");
   add("explore.go", "Explore →", "مشاهده ←", "Esplora →");
   add("explore.education.p", "MSc AI4ST at UNIMIB, plus earlier mechanical engineering degrees.", "کارشناسی ارشد AI4ST در UNIMIB، به‌همراه مدارک پیشین مهندسی مکانیک.", "Laurea magistrale AI4ST all’UNIMIB, oltre a titoli precedenti in ingegneria meccanica.");
-  add("explore.research.p", "A new paper on small-sample ML surrogates, plus journal articles and a book.", "مقاله‌ای تازه درباره‌ی مدل‌های جانشین یادگیری ماشین با نمونه‌ی محدود، به‌علاوه‌ی مقالات علمی و یک کتاب.", "Un nuovo articolo sui surrogati di machine learning a campione piccolo, oltre ad articoli su rivista e un libro.");
+  add("explore.research.p", "A new paper on deflector parameters for a Savonius turbine, using DoE and RSM, plus journal articles and a book.", "مقاله‌ای تازه درباره‌ی پارامترهای منحرف‌کننده برای توربین ساونیوس، با طراحی آزمایش‌ها و روش سطح پاسخ، به‌علاوه‌ی مقالات علمی و یک کتاب.", "Un nuovo articolo sui parametri dei deflettori per una turbina Savonius, con DoE e RSM, oltre ad articoli su rivista e un libro.");
   add("explore.patents.p", "Two Iranian patents: a wind-velocity duct and a blower wind tunnel.", "دو اختراع ثبت‌شده در ایران: مجرای افزایش سرعت باد و تونل باد دمنده.", "Due brevetti iraniani: un condotto per aumentare la velocità del vento e una galleria del vento a soffiante.");
   add("explore.experience.p", "From mechanical design and CFD in industry to AI training and research.", "از طراحی مکانیکی و CFD در صنعت تا آموزش هوش مصنوعی و پژوهش.", "Dalla progettazione meccanica e dalla CFD in ambito industriale alla formazione e alla ricerca in IA.");
   add("explore.skills.p", "Python, machine learning, CFD, high-performance computing and engineering design.", "پایتون، یادگیری ماشین، CFD، رایانش با عملکرد بالا و طراحی مهندسی.", "Python, machine learning, CFD, calcolo ad alte prestazioni e progettazione ingegneristica.");
@@ -401,7 +401,7 @@
     "explore.sub": "Siirry osioon — jokaisella sivulla on sama valikko, teema ja avustaja.",
     "explore.go": "Tutustu →",
     "explore.education.p": "AI4ST-maisteriohjelma UNIMIB:ssä sekä aiemmat konetekniikan tutkinnot.",
-    "explore.research.p": "Uusi artikkeli pienten otosten ML-sijaismalleista sekä lehtiartikkeleita ja kirja.",
+    "explore.research.p": "Uusi artikkeli Savonius-turbiinin deflektoriparametreista DoE- ja RSM-menetelmin sekä lehtiartikkeleita ja kirja.",
     "explore.patents.p": "Kaksi iranilaista patenttia: tuulennopeuskanava ja puhallintuulitunneli.",
     "explore.experience.p": "Mekaanisesta suunnittelusta ja teollisuuden CFD:stä tekoälykoulutukseen ja tutkimukseen.",
     "explore.skills.p": "Python, koneoppiminen, CFD, suurteholaskenta ja insinöörisuunnittelu.",
