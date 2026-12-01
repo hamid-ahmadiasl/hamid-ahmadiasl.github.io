@@ -25,6 +25,7 @@ assets/wallpaper.svg  one continuous neural-network + CFD wallpaper fixed behind
 assets/wallpaper-flow.json  streamline paths + vortex data used to animate the wallpaper
 assets/            (optional: put photo.jpg here)
 README.md
+llms.txt           machine-readable profile for AI assistants and people
 ```
 
 Old single-page addresses such as `https://hamid-ahmadiasl.github.io/#research` automatically redirect to the new pages (for example `research.html`).
@@ -72,3 +73,5 @@ The site ships `robots.txt` and `sitemap.xml` (nine public pages; the 404 page i
 4. Add `https://hamid-ahmadiasl.github.io` as the website on your LinkedIn, Google Scholar and GitHub profiles.
 
 Language variants (`?lang=it`, `?lang=fi`, `?lang=fa`) are applied in the browser only; the HTML source stays English. Alternate `hreflang` URLs are therefore not advertised; each page’s canonical URL is the English address without a `lang` query.
+
+`robots.txt` allows ordinary search crawlers and well-known AI / answer-engine crawlers (for example GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Googlebot, Bingbot and Applebot). A short, factual profile for language models is at [`/llms.txt`](https://hamid-ahmadiasl.github.io/llms.txt) and is listed in the sitemap. It only restates information already on the site.
