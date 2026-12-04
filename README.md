@@ -5,7 +5,7 @@ A static multi-page site (HTML + CSS + JS, no build step) for GitHub Pages. The 
 ```
 index.html         Home — 3D hero, a short profile, and highlight cards
 education.html     Academic background
-research.html      Research and publications (papers and book)
+research.html      Research and publications (papers and book), plus the research-lineage timeline
 patents.html       Patents
 experience.html    Professional experience
 skills.html        Technical skills

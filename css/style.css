@@ -655,3 +655,9 @@ html[dir="rtl"] .btn{direction:rtl}
 html[dir="rtl"] [dir="ltr"]{direction:ltr;unicode-bidi:isolate;text-align:left}
 html[dir="rtl"] .tome__abstract-fa{direction:rtl;unicode-bidi:isolate;text-align:right}
 
+
+/* v44: research lineage timeline */
+.section--story .section__sub{margin-bottom:1.6rem;max-width:62ch}
+.timeline--story .timeline__years{white-space:normal}
+.timeline--story .card p{margin-bottom:.4rem}
+.story__links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
