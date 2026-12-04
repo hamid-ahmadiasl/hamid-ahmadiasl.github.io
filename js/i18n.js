@@ -188,7 +188,7 @@
   add("explore.sub", "Jump into a section — each page has the same menu, theme and assistant.", "وارد هر بخش شوید — همه‌ی صفحه‌ها منو، ظاهر و دستیار یکسانی دارند.", "Entra in una sezione: ogni pagina ha lo stesso menu, lo stesso tema e lo stesso assistente.");
   add("explore.go", "Explore →", "مشاهده ←", "Esplora →");
   add("explore.education.p", "MSc AI4ST at UNIMIB, plus earlier mechanical engineering degrees.", "کارشناسی ارشد AI4ST در UNIMIB، به‌همراه مدارک پیشین مهندسی مکانیک.", "Laurea magistrale AI4ST all’UNIMIB, oltre a titoli precedenti in ingegneria meccanica.");
-  add("explore.research.p", "A new paper on deflector parameters for a Savonius turbine, using DoE and RSM, plus journal articles and a book.", "مقاله‌ای تازه درباره‌ی پارامترهای منحرف‌کننده برای توربین ساونیوس، با طراحی آزمایش‌ها و روش سطح پاسخ، به‌علاوه‌ی مقالات علمی و یک کتاب.", "Un nuovo articolo sui parametri dei deflettori per una turbina Savonius, con DoE e RSM, oltre ad articoli su rivista e un libro.");
+  add("explore.research.p", "A new paper on deflector parameters for a Savonius turbine, the story behind it, plus journal articles and a book.", "مقاله‌ای تازه درباره‌ی پارامترهای منحرف‌کننده برای توربین ساونیوس و داستان شکل‌گیری آن، به‌علاوه‌ی مقالات علمی و یک کتاب.", "Un nuovo articolo sui parametri dei deflettori per una turbina Savonius, la storia che c’è dietro, oltre ad articoli su rivista e un libro.");
   add("explore.patents.p", "Two Iranian patents: a wind-velocity duct and a blower wind tunnel.", "دو اختراع ثبت‌شده در ایران: مجرای افزایش سرعت باد و تونل باد دمنده.", "Due brevetti iraniani: un condotto per aumentare la velocità del vento e una galleria del vento a soffiante.");
   add("explore.experience.p", "From mechanical design and CFD in industry to AI training and research.", "از طراحی مکانیکی و CFD در صنعت تا آموزش هوش مصنوعی و پژوهش.", "Dalla progettazione meccanica e dalla CFD in ambito industriale alla formazione e alla ricerca in IA.");
   add("explore.skills.p", "Python, machine learning, CFD, high-performance computing and engineering design.", "پایتون، یادگیری ماشین، CFD، رایانش با عملکرد بالا و طراحی مهندسی.", "Python, machine learning, CFD, calcolo ad alte prestazioni e progettazione ingegneristica.");
@@ -310,6 +310,23 @@
   add("pubs.close", "Close publication", "بستن اثر", "Chiudi la pubblicazione");
   add("pubs.openAria", "Open publication", "گشودن اثر", "Apri la pubblicazione");
   add("pubs.new", "New", "تازه", "Nuovo");
+  add("res.story.h", "Research lineage", "مسیر شکل‌گیری پژوهش", "Come è nata la ricerca");
+  add("res.story.sub", "How one flow-control idea grew, step by step, from a master’s thesis on ducts into a published paper on Savonius deflectors.", "اینکه یک ایده‌ی کنترل جریان چگونه گام‌به‌گام از پایان‌نامه‌ی کارشناسی ارشد درباره‌ی مجرا به مقاله‌ای منتشرشده درباره‌ی منحرف‌کننده‌های توربین ساونیوس رسید.", "Come un’idea di controllo del flusso è cresciuta passo dopo passo, da una tesi magistrale sui condotti a un articolo pubblicato sui deflettori per turbine Savonius.");
+  add("res.story.1.t", "Master’s thesis: a duct that speeds up the wind", "پایان‌نامه‌ی کارشناسی ارشد: مجرایی که سرعت باد را بالا می‌برد", "Tesi magistrale: un condotto che accelera il vento");
+  add("res.story.1.p", "My master’s thesis was about designing and building a duct that raises the wind velocity for horizontal-axis wind turbines, studied with wind-tunnel experiments and CFD. It led to the ducted-turbine papers and the wind-velocity duct patent listed on this site.", "پایان‌نامه‌ی کارشناسی ارشد من درباره‌ی طراحی و ساخت مجرایی بود که سرعت باد را برای توربین‌های بادی محور افقی افزایش می‌دهد و با آزمایش در تونل باد و دینامیک سیالات محاسباتی (CFD) بررسی شد. نتیجه‌ی آن مقاله‌های توربین مجراداری و اختراع مجرای افزایش سرعت باد بود که در همین سایت آمده‌اند.", "La mia tesi magistrale riguardava la progettazione e la costruzione di un condotto che aumenta la velocità del vento per le turbine eoliche ad asse orizzontale, studiato con esperimenti in galleria del vento e CFD. Ha portato agli articoli sulle turbine intubate e al brevetto del condotto per aumentare la velocità del vento, elencati in questo sito.");
+  add("res.story.2.t", "A new idea: static deflectors for a Savonius turbine", "ایده‌ای تازه: منحرف‌کننده‌های ثابت برای توربین ساونیوس", "Una nuova idea: deflettori statici per una turbina Savonius");
+  add("res.story.2.p", "A Savonius rotor is driven by drag, but wind hitting the convex blade creates negative torque. I proposed static deflectors that shield the returning blade and guide faster wind into the driving blade, carrying the “speed up the wind” idea from ducts over to a drag-driven rotor.", "روتور ساونیوس با نیروی پسا می‌چرخد، اما برخورد باد با پره‌ی محدب گشتاور منفی ایجاد می‌کند. من منحرف‌کننده‌های ثابتی را پیشنهاد دادم که پره‌ی برگشتی را محافظت کنند و باد سریع‌تر را به پره‌ی محرک هدایت کنند؛ یعنی ایده‌ی «افزایش سرعت باد» را از مجرا به یک روتور پسامحور بردم.", "Un rotore Savonius è mosso dalla resistenza, ma il vento che colpisce la pala convessa genera una coppia negativa. Ho proposto deflettori statici che proteggono la pala di ritorno e convogliano vento più veloce sulla pala motrice, portando l’idea di “accelerare il vento” dai condotti a un rotore a resistenza.");
+  add("res.story.3.t", "November 2023: the first simulation, shared on LinkedIn", "نوامبر 2023: نخستین شبیه‌سازی، منتشرشده در LinkedIn", "Novembre 2023: la prima simulazione, condivisa su LinkedIn");
+  add("res.story.3.p", "I shared a transient 6DOF Fluent simulation of a static deflector on a two-bladed Savonius rotor, looking at rotational speed and pressure contours.", "یک شبیه‌سازی گذرای 6 درجه‌ی آزادی (6DOF) در Fluent از یک منحرف‌کننده‌ی ثابت روی توربین ساونیوس دوپره را منتشر کردم که سرعت دورانی و کانتورهای فشار را بررسی می‌کرد.", "Ho condiviso una simulazione Fluent 6DOF transitoria di un deflettore statico su un rotore Savonius a due pale, osservando velocità di rotazione e contorni di pressione.");
+  add("res.story.4.t", "Published: a design-space analysis of the deflectors", "منتشرشد: تحلیل فضای طراحی منحرف‌کننده‌ها", "Pubblicato: analisi dello spazio di progetto dei deflettori");
+  add("res.story.4.p", "The Wind Engineering paper studies how the number, installation angle and normalized length of the deflectors affect the driving-side velocity, using design of experiments and response surface methodology. A short video tells the story of the idea.", "مقاله‌ی Wind Engineering بررسی می‌کند که تعداد، زاویه‌ی نصب و طول بی‌بعد منحرف‌کننده‌ها چگونه بر سرعت سمت محرک اثر می‌گذارند؛ با طراحی آزمایش‌ها و روش سطح پاسخ. یک ویدیوی کوتاه داستان این ایده را روایت می‌کند.", "L’articolo su Wind Engineering studia come numero, angolo di installazione e lunghezza normalizzata dei deflettori influenzano la velocità sul lato motore, con design of experiments e response surface methodology. Un breve video racconta la storia dell’idea.");
+  add("res.story.5.t", "Into data-driven design: small-sample surrogates", "گام به طراحی داده‌محور: جانشین‌های یادگیری ماشین با داده‌ی کم", "Verso la progettazione guidata dai dati: surrogati con pochi campioni");
+  add("res.story.5.p", "A CFD-based Savonius wind-turbine case study is also the setting of my paper on the data quality and generalization reliability of small-sample machine-learning surrogates.", "یک مطالعه‌ی موردی CFD روی توربین بادی ساونیوس، بستر مقاله‌ی من درباره‌ی کیفیت داده و پایایی تعمیم‌پذیری مدل‌های جایگزین یادگیری ماشین با نمونه‌ی کم نیز هست.", "Un caso di studio CFD su una turbina eolica Savonius è anche l’ambito del mio articolo sulla qualità dei dati e l’affidabilità della generalizzazione dei surrogati di machine learning con pochi campioni.");
+  add("res.story.years1", "2013 – 2016", "2013 تا 2016", "2013 – 2016");
+  add("res.story.years2", "2019", "2019", "2019");
+  add("res.story.years3", "Nov 2023", "نوامبر 2023", "Nov 2023");
+  add("res.story.years4", "30 Nov 2026", "30 نوامبر 2026", "30 nov 2026");
+  add("res.story.years5", "26 Sep 2026", "26 سپتامبر 2026", "26 set 2026");
 
   add("skills.flow.aria", "Physics, then Engineering, then AI, leading to Intelligent Engineering Systems", "فیزیک، سپس مهندسی، سپس هوش مصنوعی، که به سامانه‌های مهندسی هوشمند می‌انجامد", "Fisica, poi ingegneria, poi IA, fino ai sistemi ingegneristici intelligenti");
   add("posts.seeLi", "See my posts on LinkedIn", "نوشته‌های من را در LinkedIn ببینید", "Vedi i miei post su LinkedIn");
@@ -401,7 +418,7 @@
     "explore.sub": "Siirry osioon — jokaisella sivulla on sama valikko, teema ja avustaja.",
     "explore.go": "Tutustu →",
     "explore.education.p": "AI4ST-maisteriohjelma UNIMIB:ssä sekä aiemmat konetekniikan tutkinnot.",
-    "explore.research.p": "Uusi artikkeli Savonius-turbiinin deflektoriparametreista DoE- ja RSM-menetelmin sekä lehtiartikkeleita ja kirja.",
+    "explore.research.p": "Uusi artikkeli Savonius-turbiinin deflektoriparametreista ja sen taustatarina sekä lehtiartikkeleita ja kirja.",
     "explore.patents.p": "Kaksi iranilaista patenttia: tuulennopeuskanava ja puhallintuulitunneli.",
     "explore.experience.p": "Mekaanisesta suunnittelusta ja teollisuuden CFD:stä tekoälykoulutukseen ja tutkimukseen.",
     "explore.skills.p": "Python, koneoppiminen, CFD, suurteholaskenta ja insinöörisuunnittelu.",
@@ -523,6 +540,23 @@
     "pubs.close": "Sulje julkaisu",
     "pubs.openAria": "Avaa julkaisu",
     "pubs.new": "Uusi",
+    "res.story.h": "Tutkimuksen tausta",
+    "res.story.sub": "Miten yksi virtauksenhallinnan idea kasvoi askel askeleelta diplomityöstä kanavista julkaistuksi artikkeliksi Savonius-turbiinin deflektoreista.",
+    "res.story.1.t": "Diplomityö: kanava, joka nopeuttaa tuulta",
+    "res.story.1.p": "Diplomityöni käsitteli kanavan suunnittelua ja rakentamista vaaka-akselisten tuuliturbiinien tuulennopeuden nostamiseksi, ja sitä tutkittiin tuulitunnelikokeilla ja CFD:llä. Se johti tällä sivustolla lueteltuihin kanavoitujen turbiinien artikkeleihin ja tuulennopeutta nostavan kanavan patenttiin.",
+    "res.story.2.t": "Uusi idea: staattiset deflektorit Savonius-turbiinille",
+    "res.story.2.p": "Savonius-roottoria pyörittää vastusvoima, mutta kuperaan lapaan osuva tuuli synnyttää negatiivisen vääntömomentin. Ehdotin staattisia deflektoreita, jotka suojaavat palaavaa lapaa ja ohjaavat nopeampaa tuulta vetävälle lavalle, ja vein ”nopeuta tuulta” -idean kanavista vastusvoimalla toimivaan roottoriin.",
+    "res.story.3.t": "Marraskuu 2023: ensimmäinen simulaatio, jaettu LinkedInissä",
+    "res.story.3.p": "Jaoin ohimenevän 6DOF-Fluent-simulaation staattisesta deflektorista kaksilapaisella Savonius-roottorilla; tarkastelussa olivat pyörimisnopeus ja painekonturit.",
+    "res.story.4.t": "Julkaistu: deflektoreiden suunnitteluavaruuden analyysi",
+    "res.story.4.p": "Wind Engineering -artikkeli tutkii, miten deflektoreiden lukumäärä, asennuskulma ja normalisoitu pituus vaikuttavat vetävän puolen nopeuteen koesuunnittelun ja vastepintamenetelmän avulla. Lyhyt video kertoo idean tarinan.",
+    "res.story.5.t": "Kohti datalähtöistä suunnittelua: pienen otoksen sijaismallit",
+    "res.story.5.p": "CFD-pohjainen Savonius-tuuliturbiinin tapaustutkimus on myös artikkelini aiheena, joka käsittelee pienen otoksen koneoppimissijaismallien datan laatua ja yleistämisen luotettavuutta.",
+    "res.story.years1": "2013 – 2016",
+    "res.story.years2": "2019",
+    "res.story.years3": "Marras 2023",
+    "res.story.years4": "30.11.2026",
+    "res.story.years5": "26.9.2026",
     "skills.flow.aria": "Fysiikka, sitten insinööritiede, sitten tekoäly, kohti älykkäitä insinöörijärjestelmiä",
     "posts.seeLi": "Katso julkaisuni LinkedInissä",
     "pubs.journalPage": "Lehden sivu",

@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "title": "Why doesn't doubling the cores always double the speed?",
+      "topic": "HPC",
+      "description": "S = 1 / ((1 − p) + p/N) <strong>High-Performance Computing</strong> splits one huge simulation across many cores with <strong>domain decomposition</strong>. <strong>Amdahl's Law</strong>: with 90% parallel work, 16 cores give only 6.4×, and no number of cores passes 10×. <strong>Gustafson's Law</strong>: grow the problem with the machine, and the speedup keeps growing almost linearly. Watch a car crash simulation get split across a cluster, see where the speedup stops, and why too many cores can even slow things down.",
+      "date": "2026-12-03",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534190951934914560/",
+      "file": "",
+      "watch": true
+    },
+    {
       "title": "How can a neural network remember what it read a moment ago?",
       "topic": "Neural Networks",
       "description": "hₜ = tanh(W xₜ + U hₜ₋₁) A <strong>Feedforward</strong> network sees one snapshot and forgets it. A <strong>Recurrent Neural Network</strong> adds a loop: its <strong>Hidden State</strong> carries a memory from step to step, so \"I grew up in France, so I speak…\" ends with \"French\". Watch the memory carry one clue through a sentence, then see how the same idea warns engineers before a bearing fails.",
