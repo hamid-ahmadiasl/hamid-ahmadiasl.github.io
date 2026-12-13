@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "title": "How does a computer find a cat in a grid of numbers?",
+      "topic": "Neural Networks",
+      "description": "(I ∗ K)(i,j) = Σₘ Σₙ I(i+m, j+n) · K(m,n) A small <strong>filter (kernel)</strong> slides across the image and builds a <strong>feature map</strong>. That is <strong>convolution</strong>, the heart of every <strong>CNN</strong>, and the same stencil idea we use in <strong>CFD</strong>. Watch a little detective sweep a filter across a cat and draw its outline, dot by dot.",
+      "date": "2026-12-10",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536729426898694145/",
+      "file": "",
+      "watch": true
+    },
+    {
+      "title": "How does a machine actually learn from its mistakes?",
+      "topic": "Optimization",
+      "description": "θ ← θ − η∇L(θ) <strong>Gradient Descent</strong> measures how wrong a model is with a <strong>Loss</strong> function, uses the <strong>Gradient</strong> to find which way is downhill, and takes a step sized by the <strong>Learning Rate</strong> η. Too big and it bounces out of the bowl; too small and it crawls. Real models add <strong>Stochastic Gradient Descent</strong>, <strong>Momentum</strong> and <strong>Adam</strong>. The same idea shapes real parts: <strong>Topology Optimization</strong> puts material only where the load needs it. Watch a house-price model fix its first bad guess, step by step, and see a bracket design itself.",
+      "date": "2026-12-07",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535636737805701120/",
+      "file": "",
+      "watch": true
+    },
+    {
       "title": "Why doesn't doubling the cores always double the speed?",
       "topic": "HPC",
       "description": "S = 1 / ((1 − p) + p/N) <strong>High-Performance Computing</strong> splits one huge simulation across many cores with <strong>domain decomposition</strong>. <strong>Amdahl's Law</strong>: with 90% parallel work, 16 cores give only 6.4×, and no number of cores passes 10×. <strong>Gustafson's Law</strong>: grow the problem with the machine, and the speedup keeps growing almost linearly. Watch a car crash simulation get split across a cluster, see where the speedup stops, and why too many cores can even slow things down.",
